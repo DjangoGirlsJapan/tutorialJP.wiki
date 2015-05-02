@@ -23,7 +23,7 @@ Issueはwaffle.ioを使ってかんばん表示もしています。
 1. 誰もアサインされていないオープンIssue(Backlog)から翻訳する対象を選択します
 2. Issueのアサインを自分にします。
 3. アサインしたIssueは#In Progressのラベルをつけます
-4. waffle.ioのかんばんの場合は、In Progressに移動させてください
+4. waffle.ioのかんばんの場合は「In Progressに移動させてください
 
 ### 作業の準備をする
 
@@ -66,7 +66,6 @@ issueで選択したファイルを翻訳します
 
 	$ git diff
 
-
 編集したファイルをコミット対象にする
 
 	$ git add <編集したファイル名>
@@ -76,9 +75,21 @@ issueで選択したファイルを翻訳します
 コメントをつけてファイルをコミットする
 
 	$ git commit -m "refs #1 hogehoge"
+	※ コミットメッセージにrefs #XXXXと書いてIsuue番号とと紐付ける
 
 コミットメッセージにキーワードを含めることで GitHub 上の Issue を自動的に閉じることができます
 
+	close #xxx
+	closes #xxx
+	closed #xxx
+	fix #xxx
+	fixes #xxx
+	fixed #xxx
+	resolve #xxx
+	resolves #xxx
+	resolved #xxx
+
+- [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 - [githubのIssuesをcloseするコミットメッセージいろいろ](http://tipshare.info/view/4eb4f72f4b2122e92a000000)
 - [Git のコミットメッセージから GitHub 上の Issue を閉じる](http://blog.snowcait.info/2014/09/22/closing-issues-via-commit-messages-on-github/)
 - [Gitのコミットメッセージの書き方](http://qiita.com/itosho/items/9565c6ad2ffc24c09364/)
@@ -86,7 +97,6 @@ issueで選択したファイルを翻訳します
 ブランチをリモートリポジトリにPushする
 
 	$ git push -u origin issue1_test
-
 
 ### プルリクエストを作成する
 
@@ -97,6 +107,13 @@ GitHubでのプルリクエストの作成方法は下記を参照ください
 - [Using pull requests](https://help.github.com/articles/using-pull-requests/)
 - [GitHub初心者はForkしない方のPull Requestから入門しよう](http://blog.qnyp.com/2013/05/28/pull-request-for-github-beginners/)
 
+### プルリクエストがマージされたら
+
+* Issueが閉じて無かったら、Issueを閉じる
+* waffle.ioのかんばんの場合は「Done」に移動させてください
+* 作業してたブランチは消去する
+
+	$ git branch -d <branchname>
 
 -----------
 
