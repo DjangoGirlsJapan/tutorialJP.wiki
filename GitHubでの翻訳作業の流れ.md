@@ -76,6 +76,7 @@ issueで選択したファイルを翻訳します
 
 - [githubのIssuesをcloseするコミットメッセージいろいろ](http://tipshare.info/view/4eb4f72f4b2122e92a000000)
 - [Git のコミットメッセージから GitHub 上の Issue を閉じる](http://blog.snowcait.info/2014/09/22/closing-issues-via-commit-messages-on-github/)
+- [Gitのコミットメッセージの書き方](http://qiita.com/itosho/items/9565c6ad2ffc24c09364/)
 
 ブランチをリモートリポジトリにPushする
 
