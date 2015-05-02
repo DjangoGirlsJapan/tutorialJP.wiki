@@ -19,7 +19,7 @@ Issueはwaffle.ioを使ってかんばん表示もしています。
 1. 誰もアサインされていないオープンIssue(Backlog)から翻訳する対象を選択します
 2. Issueのアサインを自分にします。
 3. アサインしたIssueは#In Progressのラベルをつけます
-	3-1. waffle.ioのかんばんの場合は、In Progressに移動させてください
+4. waffle.ioのかんばんの場合は、In Progressに移動させてください
 
 ### 作業の準備をする
 
