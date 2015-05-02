@@ -1,6 +1,3 @@
-GitHubでの翻訳作業の流れ
------------------
-
 GitHubとGitHub Issueを使って作業をします。  
 Issueはwaffle.ioを使ってかんばん表示もしています。
 
