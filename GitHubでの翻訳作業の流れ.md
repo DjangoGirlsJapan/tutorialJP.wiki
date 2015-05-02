@@ -12,7 +12,6 @@ Issueはwaffle.ioを使ってかんばん表示もしています。
 - [GitHub -  - 練習用(Sandbox)](https://github.com/DjangoGirlsJapan/sandbox)
 - [waffle.io - 練習用(Sandbox)](https://waffle.io/DjangoGirlsJapan/sandbox)
 
-
 ### 翻訳する対象を決める
 翻訳対象のタスクは、GitHub Issueで管理しています。 
 
@@ -73,6 +72,10 @@ issueで選択したファイルを翻訳します
 
 	$ git commit -m "refs #1 hogehoge"
 
+コミットメッセージにキーワードを含めることで GitHub 上の Issue を自動的に閉じることができます
+
+- [githubのIssuesをcloseするコミットメッセージいろいろ](http://tipshare.info/view/4eb4f72f4b2122e92a000000)
+- [Git のコミットメッセージから GitHub 上の Issue を閉じる](http://blog.snowcait.info/2014/09/22/closing-issues-via-commit-messages-on-github/)
 
 ブランチをリモートリポジトリにPushする
 
