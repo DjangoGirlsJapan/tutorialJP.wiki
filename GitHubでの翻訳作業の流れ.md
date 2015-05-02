@@ -12,6 +12,11 @@ Issueはwaffle.ioを使ってかんばん表示もしています。
 - [GitHub -  - 練習用(Sandbox)](https://github.com/DjangoGirlsJapan/sandbox)
 - [waffle.io - 練習用(Sandbox)](https://waffle.io/DjangoGirlsJapan/sandbox)
 
+### Django Girl
+
+- [Django Girls](https://github.com/DjangoGirls)
+- [Django Girls Tutorial](http://tutorial.djangogirls.org/)
+
 ### 翻訳する対象を決める
 翻訳対象のタスクは、GitHub Issueで管理しています。 
 
